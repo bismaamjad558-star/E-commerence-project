@@ -1,0 +1,282 @@
+<html>
+
+<head>
+    <title></title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+        }
+
+        #parent {
+            height: 60px;
+            width: 100%;
+            background-color: white;
+            box-shadow: 0px 1px 4px rgb(211, 210, 210);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 2;
+        }
+
+        .child {
+            height: 60px;
+            width: 80%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .clr {
+            color: rgb(92, 91, 91);
+        }
+
+        #parent2 {
+            height: 120px;
+            display: flex;
+            justify-content: center;
+            align-items: end;
+        }
+
+        #parent3 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 750px;
+            width: 100%;
+        }
+
+        #child1 {
+            display: grid;
+            width: 80%;
+            grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+            gap: 1.5rem;
+        }
+
+        .card {
+            position: relative;
+            display: grid;
+            gap: 5px;
+            z-index: 1;
+        }
+
+        .card1 {
+            color: white;
+            background-color: rgb(25, 25, 58);
+            height: 30px;
+            width: 30px;
+            display: flex;
+            position: absolute;
+            right: 1px;
+            bottom: 1px;
+            justify-content: center;
+            align-items: center;
+            z-index: 1;
+        }
+
+        .card:hover {
+            border: 1px solid black;
+            padding: 0.5rem;
+        }
+
+        img {
+            width: 100%;
+        }
+
+        .box {
+            min-height: 100px;
+            width: 350px;
+            background-color: white;
+            position: absolute;
+            right: 100%;
+            top: 0;
+            z-index: 2;
+            transition: 0.4s;
+        }
+
+        .close {
+            display: flex;
+            justify-content: end;
+        }
+
+        .ic {
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        .cart {
+            display: flex;
+            justify-content: center;
+            height: 50px;
+        }
+
+        .imgsrc {
+            height: 80px;
+            width: 80px;
+        }
+
+        .input {
+            width: 40px;
+        }
+
+        .inside {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .ic2 {
+            font-size: 20px;
+            color: #F74949;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+        }
+
+        .box2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(2px, auto));
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .but {
+            color: white;
+            background-color: #F74949;
+            border: none;
+            width: 90px;
+            height: 45px;
+            cursor: pointer;
+        }
+
+        .sp {
+            display: flex;
+            justify-content: end;
+            width: 95%;
+        }
+
+        .box3 {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 3%;
+        }
+
+        .line {
+            margin-top: 20px;
+        }
+
+        .hw {
+            min-height: 100px;
+            display: flex;
+            flex-direction: column;
+            padding: 0 10%;
+            gap: 15px;
+        }
+        .box1 {
+            right: 0;
+        }
+
+        .shop {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="parent">
+        <div class="child">
+            <p class="clr">Ecommerce</p>
+            <i class="bi bi-bag shop"></i>
+        </div>
+    </div>
+    <div id="parent2">
+        <h2>Shop Products</h2>
+    </div>
+    <div id="parent3">
+        <div id="child1">
+            <div class="card">
+                <img src="shirt.pic.jpeg" alt="" class="img">
+                <h4 class="head">AEROREADY SHIRT</h4>
+                <span class="price">25</span>
+                <i class="bi bi-bag card1"></i>
+            </div>
+            <div class="card">
+                <img src="./earpods.jpg" alt="" class="img">
+                <h4 class="head">WIRELESS AIRBUDS</h4>
+                <span class="price">100</span>
+                <i class="bi bi-bag card1"></i>
+            </div>
+            <div class="card">
+                <img src="shirt2.pic.jpeg" alt="" class="img">
+                <h4 class="head">HOODED PARKA</h4>
+                <span class="price">100</span>
+                <i class="bi bi-bag card1"></i>
+            </div>
+            <div class="card">
+                <img src="earpods.pic.jpeg" alt="" class="img">
+                <h4 class="head">STRAW METAL BOTTLE</h4>
+                <span class="price">24.04</span>
+                <i class="bi bi-bag card1"></i>
+            </div>
+            <div class="card">
+                <img src="glasses.pic.jpeg" alt="" class="img">
+                <h4 class="head">SILVER METAL SUNGLASSES</h4>
+                <span class="price">50</span>
+                <i class="bi bi-bag card1"></i>
+            </div>
+            <div class="card">
+                <img src="cap.pic.jpeg"" class="img">
+                <h4 class="head">BLACK HAT</h4>
+                <span class="price">50</span>
+                <i class="bi bi-bag card1"></i>
+            </div>
+            <div class="card">
+                <img src="./bottle.pic.jpeg" alt="" class="img">
+                <h4 class="head">BACKPACK</h4>
+                <span class="price">70</span>
+                <i class="bi bi-bag card1"></i>
+            </div>
+            <div class="card">
+                <img src="./bag.pic.jpeg" alt="" class="img">
+                <h4 class="head">ULTRABOOST 22</h4>
+                <span class="price">45</span>
+                <i class="bi bi-bag card1"></i>
+            </div>
+        </div>
+    </div>
+    <div class="box">
+        <div class="close"><i class="bi bi-x ic"></i></div>
+        <div class="cart">
+            <h2 class="font">Your Cart</h2>
+        </div>
+        <div class="hw">
+            <!-- <div class="box2">
+                <img class="imgsrc" src="./shirt.jpeg" alt="">
+                <div class="inside">
+                    <span>AEROREADY SHIRT</span>
+                    <span><b>$25</b></span>
+                    <input class="input" type="number">
+                </div>
+                <i class="bi bi-trash3-fill ic2"></i>
+            </div> -->
+        </div>
+        <hr class="line">
+        <div>
+            <span class="sp" id="tot"> </span>
+        </div>
+        <div class="box3">
+            <button class="but">Buy Now</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
